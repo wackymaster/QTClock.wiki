@@ -1,4 +1,4 @@
-### Welcome to the QTClock wiki!  
+### Welcome to the QTClock Wiki!  
 
 
 
