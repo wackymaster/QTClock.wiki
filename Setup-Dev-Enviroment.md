@@ -1,5 +1,3 @@
-# Setup Development Enviroment  
-
 ## Fetch Python 2.7.12 Here:  
 [Python 2.7.12](https://www.python.org/downloads/release/python-2712/)
 
